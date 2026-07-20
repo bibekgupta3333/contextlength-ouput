@@ -1,0 +1,4 @@
+I want to research as now agent have input context based LLM some has 250k and some has 1m. 
+I want to study the effectiveness of context length of model on agent output on different model provider.
+Mainly I want to evaluate the relatedness between context length and model output. 
+Like small context length wil have good output or bad output, and same for long context will have good output or bad output.
